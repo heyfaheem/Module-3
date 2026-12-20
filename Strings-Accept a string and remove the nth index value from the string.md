@@ -16,7 +16,26 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 Add Code Here
+```python
+```python
+def remove(s, n):
+  a = ""
+  for i in range(len(s)):
+    if i != n:
+      a += s[i]
+  return a
+
+
+text = input("Enter a string: ")
+n = int(input("Enter the index to remove: "))
+result = remove(text, n)
+print("Modified string:", result)
+```
 
 ## Output
+Enter a string: hello
+Enter the index to remove: 1
+Modified string: hllo
 
 ## Result
+The remove function skips the character at index n (1, which is 'e') and builds the updated string ("hllo"), returning and printing the final result.
